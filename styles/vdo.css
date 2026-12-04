@@ -1,0 +1,61 @@
+/* Panel de cámaras de VDO.Ninja (horador-vdo-ninja) */
+#horador-vdo-ninja {
+  position: fixed;
+  right: 320px;
+  bottom: 70px;
+  width: 520px;
+  height: 330px;
+  min-width: 240px;
+  min-height: 160px;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  background: rgba(12, 9, 7, 0.92);
+  border: 1px solid #8a6a3a;
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+  resize: both;
+  overflow: hidden;
+}
+#horador-vdo-ninja .hvn-cabecera {
+  flex: 0 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px 0 10px;
+  background: linear-gradient(90deg, rgba(230, 179, 90, 0.28), rgba(230, 179, 90, 0.06));
+  color: #f1e4c8;
+  cursor: move;
+  user-select: none;
+  font-size: 13px;
+}
+#horador-vdo-ninja .hvn-plegar {
+  width: 24px;
+  height: 22px;
+  line-height: 20px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #e6b35a;
+  cursor: pointer;
+}
+#horador-vdo-ninja iframe {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  background: #000;
+}
+#horador-vdo-ninja.moviendo iframe { pointer-events: none; }
+#horador-vdo-ninja.plegado { height: 28px !important; min-height: 28px; resize: none; }
+#horador-vdo-ninja.plegado iframe { display: none; }
+
+/* Ventana «Enlaces para OBS» */
+.horador-vdo-ninja-enlaces .window-content { gap: 8px; }
+.horador-vdo-ninja-enlaces .hvn-ayuda { margin: 0; font-size: 12px; opacity: 0.85; }
+.horador-vdo-ninja-enlaces .hvn-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.horador-vdo-ninja-enlaces .hvn-quien span { font-size: 11px; opacity: 0.7; margin-left: 6px; }
+.horador-vdo-ninja-enlaces .hvn-fila { display: flex; gap: 4px; margin-top: 2px; }
+.horador-vdo-ninja-enlaces .hvn-fila input { flex: 1; font-family: monospace; font-size: 11px; }
+.horador-vdo-ninja-enlaces .hvn-fila button { flex: 0 0 32px; }
+.horador-vdo-ninja-enlaces .hvn-pie { display: flex; justify-content: flex-end; }
+.horador-vdo-ninja-enlaces .hvn-pie button { flex: 0 0 auto; }

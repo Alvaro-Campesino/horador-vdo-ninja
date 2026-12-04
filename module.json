@@ -1,0 +1,28 @@
+{
+  "id": "horador-vdo-ninja",
+  "title": "Cámaras de VDO.Ninja (Horador)",
+  "description": "Muestra la sala de VDO.Ninja de la partida en un panel flotante dentro de Foundry: cada usuario emite su cámara y micro y ve a los demás. El máster entra como DM01; cada jugador con el identificador de su enlace (nombre sin tildes ni espacios + 01).",
+  "version": "1.1.0",
+  "authors": [
+    {
+      "name": "Horador de Surcos"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/vdo.mjs"
+  ],
+  "styles": [
+    "styles/vdo.css"
+  ],
+  "languages": [],
+  "url": "https://github.com/Alvaro-Campesino/horador-vdo-ninja",
+  "manifest": "https://github.com/Alvaro-Campesino/horador-vdo-ninja/releases/latest/download/module.json",
+  "download": "https://github.com/Alvaro-Campesino/horador-vdo-ninja/releases/download/v1.1.0/horador-vdo-ninja.zip",
+  "bugs": "https://github.com/Alvaro-Campesino/horador-vdo-ninja/issues",
+  "license": "LICENSE",
+  "readme": "README.md"
+}
